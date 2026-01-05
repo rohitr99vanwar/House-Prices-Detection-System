@@ -1,5 +1,4 @@
 # 🏠 House Prices Detection
-
 House Prices Detection is a machine learning project that predicts house prices based on key property features. The model is trained on historical housing data to provide accurate and reliable price estimations.
 
 ## 📌 Features
